@@ -1,0 +1,14 @@
+# Old versions kept only on this computer
+_arquivo/
+
+# Build output
+*.o
+converter
+aggregator
+data/gen_data
+
+# Generated data and results
+dna_*.txt
+patient_*.bin
+patient_data_fifo
+estatisticas.txt
