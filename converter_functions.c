@@ -72,14 +72,14 @@ int save_patient(const Patient *p, const char *mode, int fd, int patient_id) {
             perror("Erro ao criar ficheiro binário");
             return -1;
         }
-        if (write(output_fd, p, sizeof(Patient)) < sizeof(Patient)) {
+        if (write(output_fd, p, sizeof(Patient)) != (ssize_t)sizeof(Patient)){
             perror("Erro ao escrever no ficheiro binário");
             close(output_fd);
             return -1;
         }
         close(output_fd);
     } else if (strcmp(mode, "fifo") == 0) {
-        if (write(fd, p, sizeof(Patient)) < sizeof(Patient)) {
+        if (write(fd, p, sizeof(Patient)) != (ssize_t)sizeof(Patient)) {
             perror("Erro ao escrever no FIFO");
             return -1;
         }
