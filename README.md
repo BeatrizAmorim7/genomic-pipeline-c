@@ -25,9 +25,11 @@ Developed for the *Software Platforms* course (MSc in Biomedical Engineering, Un
 | Parallelism (4 processes) | FIFO | Time (s) | Patients / s |
 |:---:|:---:|---:|---:|
 | ✗ | ✗ | 0.740 | 135 |
-| ✓ | ✗ | 0.343 | 296 |
-| ✗ | ✓ | 0.618 | 163 |
-| ✓ | ✓ | 0.353 | 288 |
+| ✓ | ✗ | 0.343 | 292 |
+| ✗ | ✓ | 0.618 | 162 |
+| ✓ | ✓ | 0.353 | 283 |
+
+Patients / s = 100 patients ÷ time.
 
 Parallelism had the biggest effect, halving the run time. The best results came with 2 to 4 processes, and more processes made it slightly slower because of the cost of managing them. The FIFO helps less, because the bottleneck is processing the sequences, not reading and writing files.
 
