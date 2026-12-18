@@ -56,7 +56,7 @@ echo "-------------------------------------------------------------------"
 echo "Testando com FIFO e sem processos..."
 time (./aggregator $NUM_PATIENTS "fifo" & ./converter $INPUT_FILE $SEQ_SIZE $NUM_PATIENTS 0 "fifo")
 cat estatisticas.txt
-echo "Teste 3 concluído"
+echo "Teste 2 concluído"
 echo "-------------------------------------------------------------------"
 echo
 make clean
@@ -66,7 +66,7 @@ make
 echo "Testando com FIFO e 4 processos..."
 time (./aggregator $NUM_PATIENTS "fifo" & ./converter $INPUT_FILE $SEQ_SIZE $NUM_PATIENTS 4 "fifo")
 cat estatisticas.txt
-echo "Teste 4 concluído"
+echo "Teste 3 concluído"
 
 make clean
 
